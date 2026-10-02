@@ -211,7 +211,7 @@ BharatKart-Sales-Analytics/
 
 ## 👤 Author
 
-**Krishna Srivastava**
+**Krishna Srivastava** 
 
 - GitHub: [krishna-srivastava](https://github.com/krishna-srivastava)
 - LinkedIn: [krishna-srivastava](https://www.linkedin.com/in/krishna-srivastava-b402a1323/)
