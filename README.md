@@ -1,6 +1,6 @@
 # BharatKart Sales Analytics
 
-## 📌 Project Overview
+## 📌 Project Overview   
 
 BharatKart Sales Analytics is an end-to-end e-commerce analytics project built using **Python, Pandas, SQL, and Power BI** to analyze customers, orders, products, sellers, payments, and returns for an Indian e-commerce marketplace.
 
