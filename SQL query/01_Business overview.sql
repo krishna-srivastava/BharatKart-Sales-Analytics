@@ -1,4 +1,4 @@
-USE bharatkart;
+USE bharatkart;  
 
 SELECT * FROM customers LIMIT 5;
 SELECT * FROM sellers LIMIT 5;
